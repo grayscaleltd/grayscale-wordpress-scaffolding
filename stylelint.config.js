@@ -22,7 +22,7 @@ export default {
     'scss/comment-no-empty': null,
     'scss/dollar-variable-empty-line-before': null,
     'scss/double-slash-comment-empty-line-before': null,
-    '@stylistic/selector-list-comma-newline-after': null,
+    '@stylistic/scss/selector-list-comma-newline-after': null,
   },
   'overrides': [
     {
@@ -74,6 +74,7 @@ export default {
         'selector-no-qualifying-type': null,
         'selector-not-notation': null,
         'scss/dollar-variable-pattern': null,
+        'scss/operator-no-newline-after': null,
       },
     },
   ],

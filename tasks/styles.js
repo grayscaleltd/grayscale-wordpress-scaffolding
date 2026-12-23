@@ -23,7 +23,7 @@ const postcssPlugins = [
   autoprefixer({
     grid: 'autoplace',
   }),
-  cssnano({safe: true}),
+  cssnano(),
   postcssCalc({
     precision: 2,
   }),

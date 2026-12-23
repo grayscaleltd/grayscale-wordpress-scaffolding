@@ -10,16 +10,16 @@
 
   // Increase legibility by keeping things together
   dl, ol, ul {
-    page-break-before: avoid;
+    break-before: avoid;
   }
 
   a, blockquote, table, pre, tr {
-    page-break-inside: avoid;
+    break-inside: avoid;
   }
 
   h1, h2, h3, h4, h5, h6,
   img {
-    page-break-after: avoid;
-    page-break-inside: avoid;
+    break-inside: avoid;
+    break-after: avoid;
   }
 }

@@ -16,14 +16,13 @@ wp.domReady(function() {
     'core/heading',
     'core/icon',
     'core/image',
-    'core/list',
     'core/list-item',
+    'core/list',
     'core/media-text',
     'core/missing',
     'core/paragraph',
     'core/post-featured-image',
     'core/quote',
-    'core/tabs',
   ];
 
   const whitelistedCoreStyles = [

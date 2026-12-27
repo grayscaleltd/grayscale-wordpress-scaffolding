@@ -40,6 +40,9 @@ wp.domReady(function() {
     ['core/group', 'group-row'],
     ['core/group', 'group-stack'],
     ['core/group', 'group-grid'],
+    ['core/heading', 'h1'],
+    ['core/heading', 'h2'],
+    ['core/heading', 'h3'],
     ['core/heading', 'stretchy-heading'],
     ['core/paragraph', 'stretchy-paragraph'],
   ];

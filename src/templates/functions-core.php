@@ -59,6 +59,8 @@
 		}
 	);
 
+	add_filter('wp_enable_random_content_redirect', '__return_false');
+
 /* THEME SUPPORT (https://developer.wordpress.org/reference/functions/add_theme_support/) */
 	add_action(
 		'after_setup_theme',

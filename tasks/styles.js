@@ -12,7 +12,6 @@ import gulpSassVariables from 'gulp-sass-variables';
 import gulpSourcemaps from 'gulp-sourcemaps';
 import gulpTouchCmd from 'gulp-touch-cmd';
 import {spawn} from 'node:child_process';
-
 import postcssCalc from 'postcss-calc';
 import * as dartSass from 'sass-embedded';
 import yargs from 'yargs';
@@ -59,7 +58,7 @@ function stylesDefault(cb) {
   return gulp.src(config.styles.src, {ignore: config.styles.adminSrc})
       .pipe(gulpPlumber({errorHandler: playErrorSound}))
       .pipe(gulpSassVariables({
-        $version: packageJSON.version,
+        $version: args.v || packageJSON.version,
       }))
       .pipe(gulpIf(!(args.production || args.p), gulpSourcemaps.init()))
       .pipe(gulpIf(

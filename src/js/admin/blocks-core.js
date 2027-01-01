@@ -16,14 +16,13 @@ wp.domReady(function() {
     'core/heading',
     'core/icon',
     'core/image',
-    'core/list',
     'core/list-item',
+    'core/list',
     'core/media-text',
     'core/missing',
     'core/paragraph',
     'core/post-featured-image',
     'core/quote',
-    'core/tabs',
   ];
 
   const whitelistedCoreStyles = [
@@ -40,6 +39,9 @@ wp.domReady(function() {
     ['core/group', 'group-row'],
     ['core/group', 'group-stack'],
     ['core/group', 'group-grid'],
+    ['core/heading', 'h1'],
+    ['core/heading', 'h2'],
+    ['core/heading', 'h3'],
     ['core/heading', 'stretchy-heading'],
     ['core/paragraph', 'stretchy-paragraph'],
   ];

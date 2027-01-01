@@ -3,7 +3,10 @@ import packageJSON from '../package.json' with {type: 'json'};
 
 import gulp from 'gulp';
 import gulpStringReplace from 'gulp-string-replace';
+import yargs from 'yargs';
+import {hideBin} from 'yargs/helpers';
 
+const args = yargs(hideBin(process.argv)).argv;
 const gulpStringReplaceOption = {
   logs: {
     enabled: false,
@@ -31,7 +34,7 @@ function templatesBlock(cb) {
   return gulp.src(config.templates.blocksSrc)
       .pipe(gulpStringReplace(
           /#{\$version}/g,
-          packageJSON.version,
+          args.v || packageJSON.version,
           gulpStringReplaceOption
       ))
       .pipe(gulp.dest(config.templates.blocksDest));
